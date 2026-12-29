@@ -1,0 +1,52 @@
+/* body {
+    background-color: burlywood;
+
+    font-family: Arial, sans-serif;
+
+
+}
+
+header {
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+
+header h1{
+    margin: 02px;
+    padding: 01px;
+    text-align: left;
+ 
+
+
+}
+
+
+nav {
+   text-align:right;
+   display:flex;
+   flex-direction:row ;
+   
+  
+}
+
+nav ul{
+    display:flex;
+   flex-direction:row ;
+   margin: 06px;
+   padding: 01px;
+   list-style-type:none;
+   
+   
+}
+
+
+li a{
+    text-decoration:none;
+    color:black;
+    padding: 06px;
+   
+} */
